@@ -688,6 +688,15 @@ h1, h2, h3 {
   height: 100%;
   object-fit: cover;
   display: block;
+  transition: transform 0.45s ease;
+}
+
+.album-item img.pos-top {
+  object-position: center 20%;
+}
+
+.album-item:hover img {
+  transform: scale(1.03);
 }
 
 .album-tall {
