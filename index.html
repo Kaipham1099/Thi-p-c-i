@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thiệp Cưới — Giuse Phạm Đình Khánh &amp; Maria Nguyễn Phạm Đan Quỳnh</title>
+  <meta name="description" content="Trân trọng kính mời đến dự Lễ Thành Hôn của Giuse Phạm Đình Khánh &amp; Maria Nguyễn Phạm Đan Quỳnh — Ngày 10/01/2027 tại Pavillon Tân Sơn Nhất." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Thanh điều hướng gọn nhẹ -->
+  <nav class="topbar" aria-label="Điều hướng">
+    <a href="#top" class="topbar-brand" aria-label="Đầu trang">
+      <span class="mini-monogram">KQ</span>
+      <span>10 · 01 · 2027</span>
+    </a>
+    <div class="topbar-links">
+      <a href="#families">Gia Đình</a>
+      <a href="#events">Lịch Trình</a>
+      <a href="#album">Album</a>
+      <a href="#rsvp">Xác Nhận</a>
+    </div>
+  </nav>
+
+  <!-- 1. HERO -->
+  <header id="top" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-card reveal">
+        <div class="monogram-wrap" aria-hidden="true">
+          <!-- Monogram KQ cách điệu theo thiệp gốc -->
+          <svg class="monogram-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="60" cy="60" r="54" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.4" />
+            <text x="34" y="76" font-family="Cormorant Garamond, serif" font-size="60" font-weight="600" fill="currentColor">K</text>
+            <text x="54" y="84" font-family="Cormorant Garamond, serif" font-size="58" font-style="italic" font-weight="500" fill="currentColor" opacity="0.9">Q</text>
+          </svg>
+        </div>
+
+        <p class="eyebrow">Save The Date · Lễ Thành Hôn</p>
+
+        <div class="couple-names">
+          <div class="person">
+            <span class="saint-name">Giuse</span>
+            <h1>Phạm Đình Khánh</h1>
+            <span class="role-badge">Trưởng Nam</span>
+          </div>
+          <span class="amp" aria-hidden="true">&amp;</span>
+          <div class="person">
+            <span class="saint-name">Maria</span>
+            <h1>Nguyễn Phạm Đan Quỳnh</h1>
+            <span class="role-badge">Út Nữ</span>
+          </div>
+        </div>
+
+        <div class="hero-guest" id="guestGreetingBlock">
+          <span class="guest-label">Trân trọng kính mời:</span>
+          <strong class="guest-name" id="guestNameDisplay">Quý Khách &amp; Gia Đình</strong>
+        </div>
+
+        <div class="hero-date-strip">
+          <div class="date-col">
+            <span class="date-label">Thánh Lễ Hôn Phối</span>
+            <span class="date-main">09 · 01 · 2027</span>
+            <span class="date-sub">09:00 · Giáo Xứ Thiên Ân</span>
+          </div>
+          <div class="date-divider" aria-hidden="true"></div>
+          <div class="date-col">
+            <span class="date-label">Tiệc Mừng Chung Vui</span>
+            <span class="date-main">10 · 01 · 2027</span>
+            <span class="date-sub">18:00 · Pavillon Tân Sơn Nhất</span>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#events" class="btn btn-primary">Xem Thời Gian &amp; Chỉ Đường</a>
+          <a href="#rsvp" class="btn btn-outline">Xác Nhận Tham Dự</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. COUNTDOWN -->
+  <section class="section countdown-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Đếm Ngược Tới Ngày Chung Đôi</p>
+        <h2>Chủ Nhật, Ngày 10 Tháng 01 Năm 2027</h2>
+        <p class="lunar-note">(Nhằm Ngày 03 Tháng 12 Năm Bính Ngọ)</p>
+      </div>
+
+      <div class="countdown-grid reveal" id="countdown" aria-live="polite">
+        <div class="cd-box">
+          <span class="cd-num" id="cdDays">--</span>
+          <span class="cd-unit">Ngày</span>
+        </div>
+        <div class="cd-box">
+          <span class="cd-num" id="cdHours">--</span>
+          <span class="cd-unit">Giờ</span>
+        </div>
+        <div class="cd-box">
+          <span class="cd-num" id="cdMins">--</span>
+          <span class="cd-unit">Phút</span>
+        </div>
+        <div class="cd-box">
+          <span class="cd-num" id="cdSecs">--</span>
+          <span class="cd-unit">Giây</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. HAI BÊN GIA ĐÌNH -->
+  <section id="families" class="section families-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Trân Trọng Báo Tin Lễ Thành Hôn</p>
+        <h2>Hai Bên Gia Đình</h2>
+      </div>
+
+      <div class="families-grid">
+        <article class="family-card reveal">
+          <span class="family-side">Nhà Trai</span>
+          <p class="parents-title">Ông / Bà</p>
+          <h3>Giuse Phạm Văn Chung</h3>
+          <h3>Maria Phạm Thị Son</h3>
+          <p class="family-addr">Phường Tân Hưng, TP. Hồ Chí Minh</p>
+          <div class="family-child">
+            <span>Trưởng Nam</span>
+            <strong>Giuse Phạm Đình Khánh</strong>
+          </div>
+        </article>
+
+        <article class="family-card reveal">
+          <span class="family-side">Nhà Gái</span>
+          <p class="parents-title">Ông / Bà</p>
+          <h3>Anton Nguyễn Văn Thông</h3>
+          <h3>Maria Phạm Thị Hồng</h3>
+          <p class="family-addr">Phường Phú Thạnh, TP. Hồ Chí Minh</p>
+          <div class="family-child">
+            <span>Út Nữ</span>
+            <strong>Maria Nguyễn Phạm Đan Quỳnh</strong>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. LỊCH TRÌNH & ĐỊA ĐIỂM -->
+  <section id="events" class="section events-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Thời Gian &amp; Địa Điểm</p>
+        <h2>Chương Trình Hôn Lễ</h2>
+      </div>
+
+      <div class="events-layout">
+        <!-- Thánh Lễ Hôn Phối -->
+        <article class="event-card reveal">
+          <div class="event-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 3v18M7 8h10" stroke-linecap="round" />
+            </svg>
+          </div>
+          <span class="event-tag">Nghi Thức Công Giáo</span>
+          <h3>Thánh Lễ Hôn Phối</h3>
+          <div class="event-meta">
+            <div class="meta-row">
+              <span class="meta-label">Thời gian</span>
+              <strong>09:00 · Thứ Bảy, 09 | 01 | 2027</strong>
+              <small>(Nhằm Ngày 02 Tháng 12 Năm Bính Ngọ)</small>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Địa điểm</span>
+              <strong>Giáo Xứ Thiên Ân</strong>
+              <small>TP. Hồ Chí Minh</small>
+            </div>
+          </div>
+          <div class="event-actions">
+            <a class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Gi%C3%A1o+X%E1%BB%A9+Thi%C3%AAn+%C3%82n+TP+HCM">
+              Mở Google Maps
+            </a>
+            <button type="button" class="btn btn-ghost btn-sm" data-ics="ceremony">
+              Lưu Vào Lịch
+            </button>
+          </div>
+        </article>
+
+        <!-- Tiệc Cưới -->
+        <article class="event-card event-card-featured reveal">
+          <div class="event-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M8 21h8M12 15v6M7 3h10l-1 7a4 4 0 0 1-8 0L7 3Z" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <span class="event-tag">Tiệc Mừng Chung Vui</span>
+          <h3>Lễ Thành Hôn &amp; Tiệc Tối</h3>
+          <div class="event-meta">
+            <div class="meta-row">
+              <span class="meta-label">Thời gian</span>
+              <strong>18:00 · Chủ Nhật, 10 | 01 | 2027</strong>
+              <small>(Nhằm Ngày 03 Tháng 12 Năm Bính Ngọ)</small>
+              <div class="timeline-pills">
+                <span>Đón khách: 18:00</span>
+                <span>Khai tiệc: 19:00</span>
+              </div>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Địa điểm</span>
+              <strong>Trung Tâm Hội Nghị Tiệc Cưới Pavillon Tân Sơn Nhất</strong>
+              <small class="hall-highlight">Sảnh Grand Diamond – Tầng 4</small>
+              <small>202 Hoàng Văn Thụ, Phường Đức Nhuận, TP. HCM</small>
+            </div>
+          </div>
+          <div class="event-actions">
+            <a class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Pavillon+T%C3%A2n+S%C6%A1n+Nh%E1%BA%A5t+202+Ho%C3%A0ng+V%C4%83n+Th%E1%BB%A5">
+              Chỉ Đường Đến Sảnh Tiệc
+            </a>
+            <button type="button" class="btn btn-outline btn-sm" data-ics="reception">
+              Lưu Vào Lịch
+            </button>
+          </div>
+        </article>
+
+        <!-- Lịch Tháng 01/2027 -->
+        <aside class="calendar-card reveal" aria-label="Lịch tháng 1 năm 2027">
+          <div class="cal-head">
+            <span>Tháng 01</span>
+            <strong>2027</strong>
+          </div>
+          <div class="cal-weekdays">
+            <span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span><span>CN</span>
+          </div>
+          <div class="cal-days" id="calendarDays"></div>
+          <div class="cal-legend">
+            <span><i class="dot dot-ceremony"></i> 09/01: Thánh Lễ</span>
+            <span><i class="dot dot-reception"></i> 10/01: Tiệc Cưới</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ALBUM KHOẢNH KHẮC (Thay ảnh thật tại đây) -->
+  <section id="album" class="section album-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Khoảnh Khắc Đáng Nhớ</p>
+        <h2>Album Ảnh Cưới</h2>
+        <p class="section-desc">
+          Ghi dấu hành trình yêu thương của Khánh &amp; Quỳnh. (Bạn có thể thay thế 4 khung bên dưới bằng ảnh cưới thật của hai bạn).
+        </p>
+      </div>
+
+      <!--
+        HƯỚNG DẪN THAY ẢNH:
+        1. Tạo thư mục "images" trong cùng thư mục với file index.html này.
+        2. Chép ảnh vào (vd: anh-1.jpg, anh-2.jpg, anh-3.jpg, anh-4.jpg).
+        3. Thay thẻ <div class="photo-placeholder">...</div> bằng <img src="./images/anh-1.jpg" alt="Đình Khánh & Đan Quỳnh" />
+      -->
+      <div class="album-grid">
+        <figure class="album-item album-tall reveal">
+          <div class="photo-placeholder">
+            <span class="ph-num">01</span>
+            <span class="ph-title">Ảnh Chính Cặp Đôi</span>
+            <span class="ph-hint">Khuyến nghị tỉ lệ 3:4</span>
+          </div>
+        </figure>
+        <figure class="album-item reveal">
+          <div class="photo-placeholder">
+            <span class="ph-num">02</span>
+            <span class="ph-title">Khoảnh Khắc Bên Nhau</span>
+            <span class="ph-hint">Khuyến nghị tỉ lệ 4:3</span>
+          </div>
+        </figure>
+        <figure class="album-item reveal">
+          <div class="photo-placeholder">
+            <span class="ph-num">03</span>
+            <span class="ph-title">Áo Dài / Vest Cưới</span>
+            <span class="ph-hint">Khuyến nghị tỉ lệ 4:3</span>
+          </div>
+        </figure>
+        <figure class="album-item album-wide reveal">
+          <div class="photo-placeholder">
+            <span class="ph-num">04</span>
+            <span class="ph-title">Nắm Tay Nhau Đi Khắp Thế Gian</span>
+            <span class="ph-hint">Khuyến nghị tỉ lệ 16:9</span>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. XÁC NHẬN THAM DỰ & LỜI CHÚC -->
+  <section id="rsvp" class="section rsvp-section">
+    <div class="container">
+      <div class="rsvp-grid">
+        <div class="rsvp-box reveal">
+          <div class="section-head left">
+            <p class="eyebrow">Phúc Đáp</p>
+            <h2>Xác Nhận Tham Dự &amp; Gửi Lời Chúc</h2>
+            <p class="section-desc">
+              Sự hiện diện của Quý Khách là niềm vinh hạnh lớn lao cho gia đình chúng tôi.
+            </p>
+          </div>
+
+          <form id="rsvpForm" class="rsvp-form">
+            <div class="form-group">
+              <label for="rsvpName">Tên Quý Khách *</label>
+              <input id="rsvpName" type="text" required placeholder="Nhập họ tên hoặc tên thân mật" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="rsvpSide">Khách của gia đình</label>
+                <select id="rsvpSide">
+                  <option value="Cả hai bên">Bạn chung / Cả hai bên</option>
+                  <option value="Nhà trai (Đình Khánh)">Nhà trai (Đình Khánh)</option>
+                  <option value="Nhà gái (Đan Quỳnh)">Nhà gái (Đan Quỳnh)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="rsvpCount">Số người tham dự</label>
+                <select id="rsvpCount">
+                  <option value="1">1 người</option>
+                  <option value="2">2 người</option>
+                  <option value="3">3 người</option>
+                  <option value="4">4 người</option>
+                  <option value="0">Rất tiếc, không thể tham dự</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="rsvpWish">Lời chúc gửi Cô Dâu &amp; Chú Rể</label>
+              <textarea id="rsvpWish" rows="3" placeholder="Chúc hai bạn trăm năm hạnh phúc..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Gửi Xác Nhận &amp; Lời Chúc</button>
+            <p class="form-status" id="rsvpStatus" role="status"></p>
+          </form>
+        </div>
+
+        <aside class="wishes-box reveal">
+          <div class="wishes-head">
+            <h3>Sổ Lưu Bút</h3>
+            <button type="button" class="btn-gift" id="openGiftBtn">Hộp Mừng Cưới (QR)</button>
+          </div>
+          <div class="wishes-list" id="wishesList"></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-monogram">Giuse Phạm Đình Khánh &amp; Maria Nguyễn Phạm Đan Quỳnh</p>
+      <p class="footer-sub">Sự hiện diện của Quý Khách là niềm vinh hạnh cho gia đình chúng tôi · 10.01.2027</p>
+    </div>
+  </footer>
+
+  <!-- MODAL MỪNG CƯỚI -->
+  <div class="modal" id="giftModal" hidden aria-modal="true" role="dialog" aria-labelledby="giftTitle">
+    <div class="modal-backdrop" id="giftBackdrop"></div>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="closeGiftBtn" aria-label="Đóng">&times;</button>
+      <p class="eyebrow">Gửi Quà Mừng Hạnh Phúc</p>
+      <h3 id="giftTitle">Mừng Cưới Cô Dâu &amp; Chú Rể</h3>
+      <p class="modal-sub">Thay hình ảnh mã QR ngân hàng của bạn vào hai khung bên dưới nếu muốn sử dụng tính năng này.</p>
+      <div class="qr-grid">
+        <div class="qr-card">
+          <div class="qr-placeholder">QR Nhà Trai</div>
+          <strong>Phạm Đình Khánh</strong>
+          <span>Ngân hàng · Số tài khoản</span>
+        </div>
+        <div class="qr-card">
+          <div class="qr-placeholder">QR Nhà Gái</div>
+          <strong>Nguyễn Phạm Đan Quỳnh</strong>
+          <span>Ngân hàng · Số tài khoản</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
